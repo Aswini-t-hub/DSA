@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/Aswini-t-hub/DSA/tree/master/0485-max-consecutive-ones) |
 | [0989-add-to-array-form-of-integer](https://github.com/Aswini-t-hub/DSA/tree/master/0989-add-to-array-form-of-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Aswini-t-hub/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1672-richest-customer-wealth](https://github.com/Aswini-t-hub/DSA/tree/master/1672-richest-customer-wealth) |
 ## Simulation
 |  |
 | ------- |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Aswini-t-hub/DSA/tree/master/0054-spiral-matrix) |
+| [1672-richest-customer-wealth](https://github.com/Aswini-t-hub/DSA/tree/master/1672-richest-customer-wealth) |
 ## Linked List
 |  |
 | ------- |
