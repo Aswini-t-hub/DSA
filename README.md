@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Aswini-t-hub/DSA/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/Aswini-t-hub/DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Aswini-t-hub/DSA/tree/master/0013-roman-to-integer) |
+| [1512-number-of-good-pairs](https://github.com/Aswini-t-hub/DSA/tree/master/1512-number-of-good-pairs) |
 ## Math
 |  |
 | ------- |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0989-add-to-array-form-of-integer](https://github.com/Aswini-t-hub/DSA/tree/master/0989-add-to-array-form-of-integer) |
 | [1137-n-th-tribonacci-number](https://github.com/Aswini-t-hub/DSA/tree/master/1137-n-th-tribonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Aswini-t-hub/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1512-number-of-good-pairs](https://github.com/Aswini-t-hub/DSA/tree/master/1512-number-of-good-pairs) |
 | [1518-water-bottles](https://github.com/Aswini-t-hub/DSA/tree/master/1518-water-bottles) |
 | [1780-check-if-number-is-a-sum-of-powers-of-three](https://github.com/Aswini-t-hub/DSA/tree/master/1780-check-if-number-is-a-sum-of-powers-of-three) |
 ## Binary Search
@@ -66,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0989-add-to-array-form-of-integer](https://github.com/Aswini-t-hub/DSA/tree/master/0989-add-to-array-form-of-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Aswini-t-hub/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1480-running-sum-of-1d-array](https://github.com/Aswini-t-hub/DSA/tree/master/1480-running-sum-of-1d-array) |
+| [1512-number-of-good-pairs](https://github.com/Aswini-t-hub/DSA/tree/master/1512-number-of-good-pairs) |
 | [1672-richest-customer-wealth](https://github.com/Aswini-t-hub/DSA/tree/master/1672-richest-customer-wealth) |
 ## Simulation
 |  |
@@ -119,4 +122,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/Aswini-t-hub/DSA/tree/master/1480-running-sum-of-1d-array) |
+## Counting
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/Aswini-t-hub/DSA/tree/master/1512-number-of-good-pairs) |
 <!---LeetCode Topics End-->
