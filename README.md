@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Aswini-t-hub/DSA/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Aswini-t-hub/DSA/tree/master/0004-median-of-two-sorted-arrays) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Aswini-t-hub/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/Aswini-t-hub/DSA/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/Aswini-t-hub/DSA/tree/master/0035-search-insert-position) |
 | [0054-spiral-matrix](https://github.com/Aswini-t-hub/DSA/tree/master/0054-spiral-matrix) |
 | [0189-rotate-array](https://github.com/Aswini-t-hub/DSA/tree/master/0189-rotate-array) |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Aswini-t-hub/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/Aswini-t-hub/DSA/tree/master/0027-remove-element) |
 | [0189-rotate-array](https://github.com/Aswini-t-hub/DSA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/Aswini-t-hub/DSA/tree/master/0283-move-zeroes) |
 ## Prefix Sum
