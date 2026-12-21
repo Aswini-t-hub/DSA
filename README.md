@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Aswini-t-hub/DSA/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/Aswini-t-hub/DSA/tree/master/0020-valid-parentheses) |
 | [0043-multiply-strings](https://github.com/Aswini-t-hub/DSA/tree/master/0043-multiply-strings) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/Aswini-t-hub/DSA/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Stack
 |  |
 | ------- |
@@ -72,12 +73,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/Aswini-t-hub/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1512-number-of-good-pairs](https://github.com/Aswini-t-hub/DSA/tree/master/1512-number-of-good-pairs) |
 | [1672-richest-customer-wealth](https://github.com/Aswini-t-hub/DSA/tree/master/1672-richest-customer-wealth) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/Aswini-t-hub/DSA/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Simulation
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/Aswini-t-hub/DSA/tree/master/0043-multiply-strings) |
 | [0054-spiral-matrix](https://github.com/Aswini-t-hub/DSA/tree/master/0054-spiral-matrix) |
 | [1518-water-bottles](https://github.com/Aswini-t-hub/DSA/tree/master/1518-water-bottles) |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/Aswini-t-hub/DSA/tree/master/2011-final-value-of-variable-after-performing-operations) |
 ## Dynamic Programming
 |  |
 | ------- |
