@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Aswini-t-hub/DSA/tree/master/0001-two-sum) |
 | [0012-integer-to-roman](https://github.com/Aswini-t-hub/DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/Aswini-t-hub/DSA/tree/master/0013-roman-to-integer) |
+| [0217-contains-duplicate](https://github.com/Aswini-t-hub/DSA/tree/master/0217-contains-duplicate) |
 | [1512-number-of-good-pairs](https://github.com/Aswini-t-hub/DSA/tree/master/1512-number-of-good-pairs) |
 ## Math
 |  |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Aswini-t-hub/DSA/tree/master/0035-search-insert-position) |
 | [0054-spiral-matrix](https://github.com/Aswini-t-hub/DSA/tree/master/0054-spiral-matrix) |
 | [0189-rotate-array](https://github.com/Aswini-t-hub/DSA/tree/master/0189-rotate-array) |
+| [0217-contains-duplicate](https://github.com/Aswini-t-hub/DSA/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/Aswini-t-hub/DSA/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/Aswini-t-hub/DSA/tree/master/0485-max-consecutive-ones) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Aswini-t-hub/DSA/tree/master/0747-largest-number-at-least-twice-of-others) |
@@ -149,5 +151,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/Aswini-t-hub/DSA/tree/master/0217-contains-duplicate) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/Aswini-t-hub/DSA/tree/master/0747-largest-number-at-least-twice-of-others) |
 <!---LeetCode Topics End-->
